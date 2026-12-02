@@ -65,6 +65,6 @@
 
 <a href="https://jpsoftware.dev" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/jpcruz88/jpcruz88/main/assets/footer.svg" alt="Gracias por visitar · Thanks for visiting" width="100%" /></a>
 
-<sub>Este README se actualiza solo con GitHub Actions · This README updates itself with GitHub Actions · <a href="https://github.com/jpcruz88/jpcruz88/actions/workflows/build.yml" target="_blank" rel="noopener noreferrer"><img src="https://github.com/jpcruz88/jpcruz88/actions/workflows/build.yml/badge.svg?branch=main" alt="Build README" /></a></sub>
+<sub>Este README se actualiza solo con <a href="https://github.com/jpcruz88/jpcruz88/actions" target="_blank" rel="noopener noreferrer">GitHub Actions</a> · This README updates itself with GitHub Actions</sub>
 
 </div>
