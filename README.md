@@ -22,6 +22,11 @@
 ## 🚀 Proyectos · Projects
 
 <!-- repos starts -->
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/jpcruz88/disk-guard" target="_blank" rel="noopener noreferrer"><b>disk-guard</b></a><br/><sub>Libera espacio en macOS solo cuando hace falta: Docker, Colima fstrim y cachés. Automático con launchd.</sub><br/><sub>🐚 Shell · 🕒 2026-12-02</sub></td><td width="50%" valign="top"><a href="https://github.com/jpcruz88/claude-code-entorno" target="_blank" rel="noopener noreferrer"><b>claude-code-entorno</b></a><br/><sub>Mi entorno de Claude Code (statusline, hooks, reglas, skills y MCP) con instaladores para Windows y Mac</sub><br/><sub>🔷 TypeScript · ⭐ 1 · 🕒 2026-12-02</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/jpcruz88/resumen-whatsapp" target="_blank" rel="noopener noreferrer"><b>resumen-whatsapp</b></a><br/><sub>Resúmenes de chats de WhatsApp (Evolution API + Gemini): separa trabajo y personal y lista las tareas pedid…</sub><br/><sub>🟨 JavaScript · 🕒 2026-11-12</sub></td><td width="50%" valign="top"><a href="https://github.com/jpcruz88/vigia-monitor" target="_blank" rel="noopener noreferrer"><b>vigia-monitor</b></a><br/><sub>Monitor de sistema para macOS que además te deja actuar sobre lo que encuentra: identifica qué aplicación c…</sub><br/><sub>🧡 Swift · 🕒 2026-11-01</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/jpcruz88/claude-mods" target="_blank" rel="noopener noreferrer"><b>claude-mods</b></a><br/><sub>&nbsp;</sub><br/><sub>🔷 TypeScript · 🕒 2026-10-31</sub></td><td width="50%" valign="top"><a href="https://github.com/jpcruz88/opencode-config" target="_blank" rel="noopener noreferrer"><b>opencode-config</b></a><br/><sub>Config de OpenCode v2: router automático de modelos por complejidad (OpenCode Go) + gomodel</sub><br/><sub>🔷 TypeScript · 🕒 2026-10-30</sub></td></tr>
+</table>
 <!-- repos ends -->
 
 ## 🛠️ Herramientas · Tools
