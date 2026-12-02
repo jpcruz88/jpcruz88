@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="JP - Desarrollador de software · Software developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0f2547"/>
+      <stop offset="1" stop-color="#1f6feb">
+        <animate attributeName="stop-color" values="#1f6feb;#8957e5;#1f6feb" dur="12s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff">
+        <animate attributeName="stop-color" values="#58a6ff;#d2a8ff;#58a6ff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#d2a8ff">
+        <animate attributeName="stop-color" values="#d2a8ff;#58a6ff;#d2a8ff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="card"><rect width="1000" height="260" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+
+    <!-- Luces flotantes / floating lights -->
+    <circle cx="110" cy="70" r="46" fill="#58a6ff" opacity="0.12">
+      <animate attributeName="cy" values="70;100;70" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.08;0.18;0.08" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="60" r="34" fill="#d2a8ff" opacity="0.12">
+      <animate attributeName="cy" values="60;95;60" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="150" r="18" fill="#3fb950" opacity="0.15">
+      <animate attributeName="cy" values="150;120;150" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="240" cy="140" r="12" fill="#58a6ff" opacity="0.2">
+      <animate attributeName="cy" values="140;115;140" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="560" cy="40" r="6" fill="#ffffff" opacity="0.5">
+      <animate attributeName="opacity" values="0.1;0.7;0.1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="330" cy="30" r="4" fill="#ffffff" opacity="0.5">
+      <animate attributeName="opacity" values="0.7;0.1;0.7" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="170" r="5" fill="#ffffff" opacity="0.5">
+      <animate attributeName="opacity" values="0.1;0.7;0.1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Texto / text -->
+    <g text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+      <text x="500" y="112" font-size="78" font-weight="700" fill="url(#title)">
+        JP
+        <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="1.2s" fill="freeze"/>
+      </text>
+      <text x="500" y="156" font-size="26" fill="#e6edf3">
+        Desarrollador de software · Software developer
+        <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3;1" dur="1.8s" fill="freeze"/>
+      </text>
+      <text x="500" y="188" font-size="18" fill="#8b949e">
+        Guadalajara, México · jpsoftware.dev
+        <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.55;1" dur="2.6s" fill="freeze"/>
+      </text>
+    </g>
+
+    <!-- Olas / waves -->
+    <path fill="#58a6ff" opacity="0.25" d="M0 222 Q250 192 500 222 T1000 222 T1500 222 T2000 222 V260 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#d2a8ff" opacity="0.2" d="M0 232 Q250 256 500 232 T1000 232 T1500 232 T2000 232 V260 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="-1000 0" to="0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#0d1117" opacity="0.55" d="M0 244 Q250 226 500 244 T1000 244 T1500 244 T2000 244 V260 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
