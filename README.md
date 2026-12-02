@@ -20,6 +20,12 @@
 ## 🚀 Lo último en mi GitHub · Latest on my GitHub
 
 <!-- repos starts -->
+- [disk-guard](https://github.com/jpcruz88/disk-guard) — Libera espacio en macOS solo cuando hace falta: Docker, Colima fstrim y cachés. Automático con launchd. · `Shell` · 2026-12-02
+- [claude-code-entorno](https://github.com/jpcruz88/claude-code-entorno) — Mi entorno de Claude Code (statusline, hooks, reglas, skills y MCP) con instaladores para Windows y Mac · `TypeScript` · ⭐ 1 · 2026-12-02
+- [resumen-whatsapp](https://github.com/jpcruz88/resumen-whatsapp) — Resúmenes de chats de WhatsApp (Evolution API + Gemini): separa trabajo y personal y lista las tareas pedidas. Solo lectura. · `JavaScript` · 2026-11-12
+- [vigia-monitor](https://github.com/jpcruz88/vigia-monitor) — Monitor de sistema para macOS que además te deja actuar sobre lo que encuentra: identifica qué aplicación consume tu RAM, CPU o disco y te ofrece cerrarla, bajarle la prioridad o recuperar espacio. · `Swift` · 2026-11-01
+- [claude-mods](https://github.com/jpcruz88/claude-mods) · `TypeScript` · 2026-10-31
+- [opencode-config](https://github.com/jpcruz88/opencode-config) — Config de OpenCode v2: router automático de modelos por complejidad (OpenCode Go) + gomodel · `TypeScript` · 2026-10-30
 <!-- repos ends -->
 
 ## 🛠️ Herramientas · Tools
