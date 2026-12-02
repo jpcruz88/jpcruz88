@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/jpcruz88/jpcruz88/main/assets/header.svg" alt="JP - Desarrollador de software · Software developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=780&height=45&lines=Agentes+de+IA+para+WhatsApp+y+voz+%C2%B7+AI+agents+for+WhatsApp+and+voice;Automatizo+procesos+y+construyo+apps+a+medida;I+automate+processes+and+build+custom+apps;Apps+propias+en+las+tiendas+%C2%B7+Own+apps+on+the+stores" alt="Agentes de IA para WhatsApp y voz · AI agents for WhatsApp and voice" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=45&lines=Agentes+de+IA+para+WhatsApp+y+voz+%C2%B7+AI+agents+for+WhatsApp+and+voice;Automatizo+procesos+y+construyo+apps+a+medida;I+automate+processes+and+build+custom+apps;Apps+propias+en+las+tiendas+%C2%B7+Own+apps+on+the+stores" alt="Agentes de IA para WhatsApp y voz · AI agents for WhatsApp and voice" />
 
 <br/>
 
@@ -35,7 +35,7 @@
 
 <img src="https://skillicons.dev/icons?i=ts,js,py,bash,cpp,swift,nodejs,vercel,git,github&perline=10" alt="TypeScript, JavaScript, Python, Bash, C++, Swift, Node.js, Vercel, Git, GitHub" />
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/WhatsApp_Business_API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Business API" />
 <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio" />
@@ -46,11 +46,8 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpcruz88/jpcruz88/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jpcruz88/jpcruz88/output/github-snake.svg" />
-  <img alt="Contribuciones de GitHub como animación / GitHub contributions animation" src="https://raw.githubusercontent.com/jpcruz88/jpcruz88/output/github-snake.svg" width="100%" />
-</picture>
+<img alt="Contribuciones de GitHub como animación / GitHub contributions animation" src="https://raw.githubusercontent.com/jpcruz88/jpcruz88/output/github-snake-dark.svg#gh-dark-mode-only" width="100%" />
+<img alt="Contribuciones de GitHub como animación / GitHub contributions animation" src="https://raw.githubusercontent.com/jpcruz88/jpcruz88/output/github-snake.svg#gh-light-mode-only" width="100%" />
 
 <br/><br/>
 
@@ -68,6 +65,6 @@
 
 <a href="https://jpsoftware.dev" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/jpcruz88/jpcruz88/main/assets/footer.svg" alt="Gracias por visitar · Thanks for visiting" width="100%" /></a>
 
-<sub>Este README se actualiza solo con GitHub Actions · This README updates itself with GitHub Actions · <a href="https://github.com/jpcruz88/jpcruz88/actions/workflows/build.yml" target="_blank" rel="noopener noreferrer"><img src="https://github.com/jpcruz88/jpcruz88/actions/workflows/build.yml/badge.svg" alt="Build README" /></a></sub>
+<sub>Este README se actualiza solo con GitHub Actions · This README updates itself with GitHub Actions · <a href="https://github.com/jpcruz88/jpcruz88/actions/workflows/build.yml" target="_blank" rel="noopener noreferrer"><img src="https://github.com/jpcruz88/jpcruz88/actions/workflows/build.yml/badge.svg?branch=main" alt="Build README" /></a></sub>
 
 </div>
