@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-label="Gracias por visitar · Thanks for visiting">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0f2547"/>
+      <stop offset="1" stop-color="#1f6feb">
+        <animate attributeName="stop-color" values="#1f6feb;#8957e5;#1f6feb" dur="12s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="card"><rect width="1000" height="140" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="140" fill="url(#bg)"/>
+
+    <!-- Olas / waves -->
+    <path fill="#58a6ff" opacity="0.25" d="M0 28 Q250 52 500 28 T1000 28 T1500 28 T2000 28 V0 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="-1000 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#d2a8ff" opacity="0.2" d="M0 18 Q250 -4 500 18 T1000 18 T1500 18 T2000 18 V0 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1000 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+
+    <circle cx="140" cy="95" r="22" fill="#58a6ff" opacity="0.14">
+      <animate attributeName="cy" values="95;110;95" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="860" cy="100" r="16" fill="#d2a8ff" opacity="0.16">
+      <animate attributeName="cy" values="100;84;100" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <g text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+      <text x="500" y="80" font-size="26" font-weight="600" fill="#e6edf3">
+        Gracias por visitar · Thanks for visiting
+        <animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/>
+      </text>
+      <text x="500" y="108" font-size="16" fill="#8b949e">jpsoftware.dev</text>
+    </g>
+  </g>
+</svg>
